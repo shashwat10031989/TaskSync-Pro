@@ -1,0 +1,6 @@
+{
+  "name": "Task List",
+  "description": "A beautiful and fluid drag-and-drop todo list featuring smart Gemini task optimization, custom reminder preferences (push alerts, WhatsApp, email), and cloud Firestore sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
